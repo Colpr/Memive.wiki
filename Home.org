@@ -4,4 +4,4 @@ Memive is a social media project with a few unusual features.
 
 Started: Jan 7 2023 
 
-![web-developer](https://user-images.githubusercontent.com/122162236/211363375-f65fe34e-17a2-4942-87e8-90e289316ae1.svg)
+[[![web-developer](https://user-images.githubusercontent.com/122162236/211363375-f65fe34e-17a2-4942-87e8-90e289316ae1.svg)]]
